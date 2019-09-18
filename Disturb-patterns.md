@@ -1,4 +1,4 @@
-`
+```
 void disturb1()
 {
     uint32_t i = 500;
@@ -51,4 +51,4 @@ void disturb2()
         i++;
     }
 }
-`
+```
